@@ -3,7 +3,7 @@ id: GitProjects
 title: Наноструктуры для тераностики и биокомпьютинга с ДНК-интерфейсом
 description: Широкое исследовательское направление; конкретная проблема и цель не
   определены.
-updated: '2026-12-09T13:08:14Z'
+updated: '2026-12-10T09:40:01Z'
 format: koi/1
 card_tags: []
 card_tag_colors: {}
@@ -36,5 +36,4 @@ git_sync_branch: koi-project
 <!-- koi:kanban board-method-pyroxidase -->
 | backlog | running | done |
 | --- | --- | --- |
-| Сравнение способов иммобилизации олигонуклеотидов <!-- id:c-2852a542 favorite:1 created:2026-12-07T16:04:38Z updated:2026-12-07T16:05:19Z --> |  |  |
-| Отчет черновик <!-- id:c-bcc50091 created:2026-12-09T13:08:04Z updated:2026-12-09T13:08:14Z --> |  |  |
+|  |  | Сравнение способов иммобилизации олигонуклеотидов <!-- id:c-2852a542 favorite:1 created:2026-12-07T16:04:38Z updated:2026-12-10T09:39:41Z --> |
